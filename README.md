@@ -1,6 +1,6 @@
 # Hack4good Stockholm
 
-A Christmas hackathon for a good cause — Saturday 5 December 2026 at Klustret, Odenplan, hosted by **n8n Stockholm** and **Stockholm AI**.
+A Christmas hackathon for a good cause, held on Saturday 5 December 2026 at Klustret, Odenplan, hosted by **n8n Stockholm** and **Stockholm AI**. The event has concluded, and the site now shows a recap with the winners, photos and a short video.
 
 Static website (no build step, Vercel-ready `public/` output directory).
 
@@ -31,5 +31,6 @@ npx vercel --prod
 - `public/index.html` — Full event info, all 4 challenge briefs (Matmissionen, Entrepreneurs Without Borders, Stockholm AI, Bring your own), schedule, rules, and judging scorecard.
 - `public/styles.css` — Dark dot-grid theme inspired by the Hack4good Stockholm fliers and the n8n brand system (`#FF91AC`).
 - `public/assets/` — Partner and host logos (`matmissionen.png`, `ewb.png`, `n8n-logo.svg`, `stockholm-ai.png`).
+- `public/assets/recap/` — Event photos and the recap video shown in the Recap section.
 - Registration: https://luma.com/n8n-0b2j
 
